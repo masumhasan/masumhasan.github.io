@@ -5,6 +5,8 @@ from dotenv import load_dotenv
 import firebase_admin
 from firebase_admin import credentials, db as admin_db
 
+import utils.transport
+import utils.session
 # Load environment variables
 load_dotenv()
 
